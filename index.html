@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d9db5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='30' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<title>Mimi Groom - груминг-салон для собак и кошек в Химках</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f0f9fa; --card:#ffffff; --line:#d8ecef;
+  --text:#14333c; --muted:#577780; --accent:#0d9db5; --accent2:#f2a541;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{overflow-x:hidden;font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2,h3{font-family:'Nunito',sans-serif;font-weight:800;line-height:1.2}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.brand{font-family:'Nunito',sans-serif;font-size:26px;font-weight:900}
+.brand span{color:var(--accent)}
+.top-phone{font-size:17px;font-weight:600;color:var(--text);text-decoration:none}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--accent);color:#fff;font-weight:600;font-size:15px;text-decoration:none;border:none;cursor:pointer}
+.btn.ghost{background:#fff;border:1.5px solid var(--accent);color:var(--accent)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:48px 0 56px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.badge b{color:var(--accent)}
+.hero h1{font-size:42px;margin-bottom:14px}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{font-size:17px;color:var(--muted);margin-bottom:26px;max-width:520px}
+.hero-photo{border-radius:var(--radius);overflow:hidden;border:1.5px solid var(--line);background:var(--card)}
+.hero-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#e2f1f4}
+.book{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:26px;max-width:520px;box-shadow:0 8px 30px rgba(13,157,181,.08)}
+.book h3{font-size:19px;margin-bottom:14px}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.book select,.book input{width:100%;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--text);font-size:14.5px;font-family:inherit}
+.book .full{grid-column:1/-1}
+.preview{background:var(--bg);border:1.5px dashed var(--line);border-radius:12px;padding:12px;font-size:13.5px;color:var(--muted);margin-top:12px;min-height:52px}
+.book-actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+h2.title{font-size:30px;margin-bottom:8px}
+p.sub{color:var(--muted);margin-bottom:30px;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;font-size:14.5px}
+.chip b{color:var(--accent)}
+.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.price-card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:20px}
+.price-card h3{font-size:17px;color:var(--accent);margin-bottom:12px}
+.price-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.price-row:last-child{border-bottom:none}
+.price-row b{white-space:nowrap;font-weight:600}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:20px}
+.step .num{font-family:'Nunito',sans-serif;font-size:28px;font-weight:900;color:var(--accent2);margin-bottom:8px}
+.step h3{font-size:16px;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--muted)}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ph{border-radius:14px;overflow:hidden;border:1.5px solid var(--line);background:var(--card)}
+.ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#e2f1f4}
+.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.promise{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px;font-size:14px;color:var(--muted)}
+.promise b{display:block;color:var(--text);font-size:15px;margin-bottom:4px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:20px;font-size:14px;color:var(--muted)}
+.rev .who{color:var(--accent);font-weight:600;font-size:13.5px;margin-top:12px}
+.rev .date{color:var(--muted);font-size:12.5px}
+.stars{color:var(--accent2);letter-spacing:2px;margin-bottom:10px}
+.faq{max-width:760px}
+.faq details{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600;font-size:15px}
+.faq p{margin-top:10px;color:var(--muted);font-size:14px}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:30px}
+.contacts h3{font-size:20px;margin-bottom:14px;color:var(--accent)}
+.contacts p{margin-bottom:8px;font-size:15px;color:var(--muted)}
+.contacts b{color:var(--text)}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
+.dock{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1.5px solid var(--line);display:flex;gap:10px;justify-content:center;padding:10px;z-index:50}
+.dock a{flex:1;max-width:180px;text-align:center;padding:11px;border-radius:999px;background:var(--bg);border:1.5px solid var(--line);color:var(--text);text-decoration:none;font-size:14px;font-weight:600}
+.dock a.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .price-grid,.reviews{grid-template-columns:1fr 1fr}
+  .steps,.promises,.photos{grid-template-columns:1fr 1fr}
+  .contacts{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+}
+@media (max-width:600px){
+  .top-phone{display:none}
+  .brand{font-size:19px}
+  .badge{white-space:normal;flex-wrap:wrap;border-radius:14px}
+  .top .btn{padding:10px 14px;font-size:13px}
+  .price-grid,.reviews,.steps,.promises,.photos{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .dock a{max-width:none;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <div class="brand">mimi groom <span>· зоосалон</span></div>
+  <div>
+    <a class="top-phone" href="tel:+79779682525">+7 (977) 968-25-25</a>
+    <a class="btn" href="#zapis" style="margin-left:14px">Записаться</a>
+  </div>
+</header>
+
+<section class="wrap hero" id="zapis">
+  <div>
+    <div class="badge">★ <b>5,0</b> · 197 оценок на Яндекс.Картах · 283 фото с грумингов</div>
+    <h1>Зоосалон, где питомца <em>берегут</em></h1>
+    <p class="lead">Стрижка, мытьё и вычес для собак и кошек на улице Маяковского в Химках. Ежедневно с 10:00 до 21:00, работаем по предварительной записи.</p>
+    <form class="book" onsubmit="return false">
+      <h3>Онлайн-запись</h3>
+      <div class="book-grid">
+        <select id="f-svc">
+          <option>Стрижка собаки, комплекс (от 3500 ₽)</option>
+          <option>Гигиена собаки (от 3000 ₽)</option>
+          <option>Экспресс-линька (от 3500 ₽)</option>
+          <option>Груминг кошки - вычес с мытьём (3500 ₽)</option>
+          <option>Мытьё и сушка (от 2000 ₽)</option>
+          <option>Стрижка под машинку с мытьём (от 3800 ₽)</option>
+          <option>Другое (уточню в сообщении)</option>
+        </select>
+        <select id="f-pet">
+          <option>Собака</option>
+          <option>Кошка</option>
+          <option>Другой питомец</option>
+        </select>
+        <select id="f-day"></select>
+        <select id="f-time">
+          <option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option>
+          <option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option>
+          <option>18:00</option><option>19:00</option><option>20:00</option>
+        </select>
+        <input id="f-name" type="text" placeholder="Ваше имя">
+        <input id="f-phone" type="tel" placeholder="Телефон +7" class="full">
+      </div>
+      <div class="preview" id="preview"></div>
+      <div class="book-actions">
+        <button class="btn" onclick="copyRequest()">Скопировать заявку</button>
+        <a class="btn ghost" href="https://t.me/mimi_groom" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn ghost" href="tel:+79779682525">Позвонить</a>
+      </div>
+    </form>
+  </div>
+  <div class="hero-photo"><img src="assets/hero.jpg" alt="Кабинет груминга Mimi Groom"></div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Что делаем</h2>
+  <p class="sub">Груминг для собак и кошек любых пород и размеров - от чихуахуа до алабая.</p>
+  <div class="chips">
+    <div class="chip"><b>Стрижка собак</b> · комплекс и гигиена, от малых пород до алабая</div>
+    <div class="chip"><b>Груминг кошек</b> · вычес, мытьё, стрижка под машинку</div>
+    <div class="chip">Экспресс-линька</div>
+    <div class="chip">Тримминг пород</div>
+    <div class="chip">Мытьё и сушка</div>
+    <div class="chip">Разбор колтунов</div>
+    <div class="chip">Стразы и украшения</div>
+    <div class="chip">Увлажняющая маска по типу шерсти</div>
+    <div class="chip">Чистка зубов щёткой и пастой</div>
+    <div class="chip">Принимаем щенков и котят</div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Прайс</h2>
+  <p class="sub">Цены по прайсу салона на Яндекс.Картах. Комплекс включает стрижку когтей, чистку ушей, мытьё в три этапа профессиональной косметикой, сушку и полную стрижку.</p>
+  <div class="price-grid">
+    <div class="price-card">
+      <h3>Собаки: малые породы</h3>
+      <div class="price-row"><span>Йоркширский терьер (гигиена)</span><b>3000 ₽</b></div>
+      <div class="price-row"><span>Йоркширский терьер (комплекс)</span><b>3500 ₽</b></div>
+      <div class="price-row"><span>Шпиц до 3 кг (гигиена)</span><b>3000 ₽</b></div>
+      <div class="price-row"><span>Шпиц от 3 до 5 кг (комплекс)</span><b>4000 ₽</b></div>
+      <div class="price-row"><span>Пудель той (комплекс)</span><b>3500 ₽</b></div>
+    </div>
+    <div class="price-card">
+      <h3>Собаки: средние и крупные</h3>
+      <div class="price-row"><span>Бордер колли (комплекс)</span><b>4000 ₽</b></div>
+      <div class="price-row"><span>Лабрадор (комплекс)</span><b>5000 ₽</b></div>
+      <div class="price-row"><span>Немецкая овчарка (комплекс)</span><b>5500 ₽</b></div>
+      <div class="price-row"><span>Акита-ину (комплекс)</span><b>5000 ₽</b></div>
+      <div class="price-row"><span>Алабай (комплекс)</span><b>8000 ₽</b></div>
+    </div>
+    <div class="price-card">
+      <h3>Кошки</h3>
+      <div class="price-row"><span>Вычес без мытья</span><b>2500 ₽</b></div>
+      <div class="price-row"><span>Вычес с мытьём</span><b>3500 ₽</b></div>
+      <div class="price-row"><span>Стрижка под машинку с мытьём</span><b>3800 ₽</b></div>
+      <div class="price-row"><span>Мейн-кун: вычес с мытьём</span><b>4000 ₽</b></div>
+      <div class="price-row"><span>Мытьё и сушка кошек</span><b>2000 ₽</b></div>
+    </div>
+    <div class="price-card">
+      <h3>Линька, мытьё, дополнительно</h3>
+      <div class="price-row"><span>Экспресс-линька</span><b>от 3500 ₽</b></div>
+      <div class="price-row"><span>Мытьё и сушка собак до 5 кг</span><b>2000 ₽</b></div>
+      <div class="price-row"><span>Мытьё и сушка собак 12–20 кг</span><b>3000 ₽</b></div>
+      <div class="price-row"><span>Разбор колтунов</span><b>от 200 ₽ / 10 мин</b></div>
+      <div class="price-row"><span>Увлажняющая маска по типу шерсти</span><b>500 ₽</b></div>
+    </div>
+  </div>
+  <p class="note">Полный прайс - 145 позиций по породам на Яндекс.Картах и по телефону +7 (977) 968-25-25.</p>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Первый груминг - по шагам</h2>
+  <p class="sub">Как проходит запись и приём для питомца, который пришёл к нам впервые.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Записываетесь</h3><p>По телефону, в Telegram или WhatsApp. Подберём мастера и удобное время, назовём точную цену под вашу породу.</p></div>
+    <div class="step"><div class="num">2</div><h3>Знакомимся</h3><p>Встретим питомца без спешки, обсудим задачу и расскажем, что входит в услугу. С кошками работаем при хозяине.</p></div>
+    <div class="step"><div class="num">3</div><h3>Работаем</h3><p>Моем в три этапа профессиональной косметикой, стрижём, вычёсываем. Питомец ждёт в загончике с подстилкой, а не в клетке.</p></div>
+    <div class="step"><div class="num">4</div><h3>Возвращаетесь</h3><p>Дадим рекомендации по уходу за шерстью дома и напомним, когда пора на следующий груминг.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Салон изнутри</h2>
+  <p class="sub">Реальные фото салона и результатов работ мастеров.</p>
+  <div class="photos">
+    <div class="ph"><img src="assets/facade-1.jpg" alt="Вывеска салона вечером"></div>
+    <div class="ph"><img src="assets/int-1.jpg" alt="Зал и ресепшн салона"></div>
+    <div class="ph"><img src="assets/int-2.jpg" alt="Рабочее место мастера"></div>
+    <div class="ph"><img src="assets/equip.jpg" alt="Инструменты грумера"></div>
+    <div class="ph"><img src="assets/work-1.jpg" alt="Кот после вычеса - рядом гора вычесанной шерсти"></div>
+    <div class="ph"><img src="assets/work-2.jpg" alt="Бордер колли после стрижки"></div>
+    <div class="ph"><img src="assets/work-3.jpg" alt="Лабрадор после стрижки"></div>
+    <div class="ph"><img src="assets/work-4.jpg" alt="Шпиц после стрижки"></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Что обещаем</h2>
+  <p class="sub">Четыре простых правила, по которым работает салон.</p>
+  <div class="promises">
+    <div class="promise"><b>Честный прайс</b>Цена названа до визита - как на карточке салона, стоимость зависит от породы и размера.</div>
+    <div class="promise"><b>Терпеливые мастера</b>Работаем и с характерными питомцами: шипящие кошки и капризные собаки - это нормально.</div>
+    <div class="promise"><b>Чистота и уют</b>Салон чистый, инструменты обрабатываются, питомец ждёт в загончике с подстилкой.</div>
+    <div class="promise"><b>Работаем каждый день</b>Открыты ежедневно 10:00–21:00, по предварительной записи. Есть парковка и пандус.</div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Отзывы хозяев</h2>
+  <p class="sub">Дословные отзывы с Яндекс.Карт.</p>
+  <div class="reviews">
+    <div class="rev">
+      <div class="stars">★★★★★</div>
+      «Ходила с котиком Кузей на вычес без мытья. Очень уютное место, персонал очень отзывчивый и вежливый :) Посещаем уже второй раз это место. Попали к мастеру Светлане, она прекрасно поладила с характерным Кузей и нашей проблемой с колтунами и большим обилием подшёостка. Вычесала из кота ещё одного кота 😂 Теперь Кузьма супер красивый, мягкий и добрый :) спасибо вам огромное 🙏🏼🫶🏻 Если не знаете куда вести своего любимого пушистика, то точно сюда, тут профессионалы знают своё дело и делают его с любовью! ♥️»
+      <div class="who">Настасья Мирошникова</div><div class="date">31 августа</div>
+    </div>
+    <div class="rev">
+      <div class="stars">★★★★★</div>
+      «Выбрала для собаки этот салон, мастера грумеры очень приятные и замечательно контактируют с моим Белопопиком, еще и хвост у нас теперь как у белки из Ледникового, на зиму просто класс! Сам салон чистый и уютный, собачка ждёт своего хозяина в милом загончике с подстилкой, а не в клетке, место расположения удобное, рядом остановки и много парковочных мест, будем постоянно посещать.»
+      <div class="who">Natalya</div><div class="date">3 декабря</div>
+    </div>
+    <div class="rev">
+      <div class="stars">★★★★★</div>
+      «Впервые посещали этот салон, были ужасные проблемы с линькой, квартира тонула в шерсти…. После посещения узнали, почему так было. Мастер Алена - потрясающий специалист, знает свое дело и очень любит животных, собачке тоже очень понравилось) рассказала нам много нового об уходе за шерстью, о чем раньше мы и подумать не могли, дала рекомендации по частоте груминга, будем ходить) После ее работы собака действительно стала намного меньше лезть, что для нас стало таким облегчением.»
+      <div class="who">Ksenia Ksenia</div><div class="date">20 ноября</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="title">Вопросы и ответы</h2>
+  <div class="faq">
+    <details>
+      <summary>Каких питомцев принимаете?</summary>
+      <p>Собак и кошек любых пород и размеров. По карточке салона принимаем и других животных: хорьков, морских свинок, кроликов, лис. Можно приходить с любым питомцем.</p>
+    </details>
+    <details>
+      <summary>Нужна ли предварительная запись?</summary>
+      <p>Да, работаем по записи: кнопка на карточке салона на Яндекс.Картах, телефон +7 (977) 968-25-25, Telegram или WhatsApp.</p>
+    </details>
+    <details>
+      <summary>Что входит в комплексную стрижку?</summary>
+      <p>Стрижка и подпиливание когтей, чистка ушей, протирание глаз, мытьё в три этапа профессиональной косметикой, сушка, выбривание гигиенических зон, полная стрижка, парфюм. Разбор колтунов оплачивается отдельно - от 200 ₽ за 10 минут.</p>
+    </details>
+    <details>
+      <summary>А если у кошки колтуны или она боится?</summary>
+      <p>Разберём колтуны - от 200 ₽ за 10 минут; при сильной запущенности мастер предложит короткую стрижку до 5 мм. С кошками работаем при хозяине - так питомцу спокойнее.</p>
+    </details>
+    <details>
+      <summary>Где вы находитесь и где парковаться?</summary>
+      <p>Химки, улица Маяковского, 19/8, первый этаж. Рядом остановки, есть парковка, пандус и доступность для коляски. Работаем ежедневно 10:00–21:00.</p>
+    </details>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="contacts">
+    <div>
+      <h3>Контакты</h3>
+      <p><b>Адрес:</b> Химки, улица Маяковского, 19/8, этаж 1</p>
+      <p><b>Часы работы:</b> ежедневно 10:00 – 21:00, по записи</p>
+      <p><b>Телефон:</b> <a href="tel:+79779682525" style="color:var(--accent)">+7 (977) 968-25-25</a></p>
+      <div class="socials">
+        <a class="btn ghost" href="https://t.me/mimi_groom" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn ghost" href="https://wa.me/79779682525" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <h3>Как добраться</h3>
+      <p>Центр Химок, улица Маяковского. Ищите вывеску «Груминг» на первом этаже, вход со стороны улицы, есть пандус. Рядом остановки и парковка.</p>
+      <p style="margin-top:14px"><a class="btn" href="https://yandex.ru/maps/org/mimi_groom/232935793995/" target="_blank" rel="noopener">Открыть на Яндекс.Картах</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Зоосалон «Mimi Groom», Химки · Демонстрационный сайт - показывает, как может выглядеть страница зоосалона с онлайн-записью</div>
+</footer>
+
+<div class="dock">
+  <a class="pri" href="tel:+79779682525">Позвонить</a>
+  <a href="https://t.me/mimi_groom" target="_blank" rel="noopener">Telegram</a>
+  <a href="https://wa.me/79779682525" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var day = document.getElementById('f-day');
+  var opts = [];
+  var now = new Date();
+  for (var i = 1; i <= 7; i++) {
+    var d = new Date(now); d.setDate(now.getDate() + i);
+    var label = d.toLocaleDateString('ru-RU', {weekday:'long', day:'numeric', month:'long'});
+    opts.push('<option>' + label + '</option>');
+  }
+  day.innerHTML = opts.join('');
+  function upd(){
+    var svc = document.getElementById('f-svc').value;
+    var pet = document.getElementById('f-pet').value;
+    var name = document.getElementById('f-name').value || '(имя)';
+    var phone = document.getElementById('f-phone').value || '(телефон)';
+    document.getElementById('preview').textContent =
+      'Здравствуйте! Хочу записаться: ' + svc + '. Питомец: ' + pet +
+      '. День: ' + day.value + ', время: ' + document.getElementById('f-time').value +
+      '. ' + name + ', ' + phone;
+  }
+  ['f-svc','f-pet','f-day','f-time','f-name','f-phone'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', upd);
+    document.getElementById(id).addEventListener('change', upd);
+  });
+  upd();
+  window.copyRequest = function(){
+    var text = document.getElementById('preview').textContent;
+    if (navigator.clipboard) { navigator.clipboard.writeText(text); }
+    var b = document.querySelector('.book-actions .btn');
+    b.textContent = 'Скопировано - вставьте в мессенджер';
+    setTimeout(function(){ b.textContent = 'Скопировать заявку'; }, 2500);
+  };
+})();
+</script>
+</body>
+</html>
