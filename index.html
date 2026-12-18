@@ -59,6 +59,12 @@ p.sub{color:var(--muted);margin-bottom:30px;max-width:640px}
 .step h3{font-size:16px;margin-bottom:6px}
 .step p{font-size:13.5px;color:var(--muted)}
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.masters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.master{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:22px}
+.master h3{font-size:20px;color:var(--accent);margin-bottom:4px}
+.master .m-spec{font-size:13.5px;font-weight:600;color:var(--text);margin-bottom:6px}
+.master .m-rate{font-size:13px;color:var(--accent2);font-weight:600;margin-bottom:10px}
+.master p{font-size:13.5px;color:var(--muted)}
 .ph{border-radius:14px;overflow:hidden;border:1.5px solid var(--line);background:var(--card)}
 .ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#e2f1f4}
 .promises{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -85,7 +91,7 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr}
   .price-grid,.reviews{grid-template-columns:1fr 1fr}
-  .steps,.promises,.photos{grid-template-columns:1fr 1fr}
+  .steps,.promises,.photos,.masters{grid-template-columns:1fr 1fr}
   .contacts{grid-template-columns:1fr}
   .hero h1{font-size:30px}
 }
@@ -94,7 +100,7 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
   .brand{font-size:19px}
   .badge{white-space:normal;flex-wrap:wrap;border-radius:14px}
   .top .btn{padding:10px 14px;font-size:13px}
-  .price-grid,.reviews,.steps,.promises,.photos{grid-template-columns:1fr}
+  .price-grid,.reviews,.steps,.promises,.photos,.masters{grid-template-columns:1fr}
   .book-grid{grid-template-columns:1fr}
   section{padding:44px 0}
   .dock a{max-width:none;font-size:13px}
@@ -119,15 +125,13 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
     <form class="book" onsubmit="return false">
       <h3>Онлайн-запись</h3>
       <div class="book-grid">
-        <select id="f-svc">
-          <option>Стрижка собаки, комплекс (от 3500 ₽)</option>
-          <option>Гигиена собаки (от 3000 ₽)</option>
-          <option>Экспресс-линька (от 3500 ₽)</option>
-          <option>Груминг кошки - вычес с мытьём (3500 ₽)</option>
-          <option>Мытьё и сушка (от 2000 ₽)</option>
-          <option>Стрижка под машинку с мытьём (от 3800 ₽)</option>
-          <option>Другое (уточню в сообщении)</option>
+        <select id="f-master" class="full">
+          <option>Любой специалист</option>
+          <option>Ирина - грумер-универсал (5,0)</option>
+          <option>Алёна - кошки, экспресс-линька (4,7)</option>
+          <option>Светлана - грумер-универсал (5,0)</option>
         </select>
+        <select id="f-svc" class="full"></select>
         <select id="f-pet">
           <option>Собака</option>
           <option>Кошка</option>
@@ -222,6 +226,31 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
 </section>
 
 <section class="wrap">
+  <h2 class="title">Наши мастера</h2>
+  <p class="sub">К каждому можно записаться отдельно - так же, как на карточке салона на Яндекс.Картах.</p>
+  <div class="masters">
+    <div class="master">
+      <h3>Ирина</h3>
+      <div class="m-spec">грумер-универсал</div>
+      <div class="m-rate">★ 5,0 · 7 оценок</div>
+      <p>Сложные характеры и запущенная шерсть - её конёк. Хозяева доверяют ей своих питомцев годами.</p>
+    </div>
+    <div class="master">
+      <h3>Алёна</h3>
+      <div class="m-spec">мастер по кошкам, мастер экспресс-линьки</div>
+      <div class="m-rate">★ 4,7 · 7 оценок</div>
+      <p>Работает с кошками при хозяине и знает всё про сезонную линьку: после её вычеса шерсть лезет в разы меньше.</p>
+    </div>
+    <div class="master">
+      <h3>Светлана</h3>
+      <div class="m-spec">грумер-универсал</div>
+      <div class="m-rate">★ 5,0 · 8 оценок</div>
+      <p>«Вычесала из кота ещё одного кота» - про неё. Мягко находит подход и к капризным, и к пушистым.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
   <h2 class="title">Салон изнутри</h2>
   <p class="sub">Реальные фото салона и результатов работ мастеров.</p>
   <div class="photos">
@@ -272,6 +301,10 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
 <section class="wrap">
   <h2 class="title">Вопросы и ответы</h2>
   <div class="faq">
+    <details>
+      <summary>Можно записаться к конкретному мастеру?</summary>
+      <p>Да. Запись на Яндекс.Картах работает через сервис yclients: можно выбрать услугу или сразу специалиста - Ирину, Алёну или Светлану. Форма записи на этой странице устроена так же: выберите мастера, услугу, день и время.</p>
+    </details>
     <details>
       <summary>Каких питомцев принимаете?</summary>
       <p>Собак и кошек любых пород и размеров. По карточке салона принимаем и других животных: хорьков, морских свинок, кроликов, лис. Можно приходить с любым питомцем.</p>
@@ -327,6 +360,91 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
 
 <script>
 (function(){
+  var SERVICES = [
+    {g:'Малые породы', items:[
+      ['Йоркширский терьер (гигиена)','3000 ₽'],
+      ['Йоркширский терьер (комплекс)','3500 ₽'],
+      ['Мальтипу до 5 кг (комплекс)','3500 ₽'],
+      ['Ши-тцу (комплекс)','3500 ₽'],
+      ['Пекинес (комплекс)','3500 ₽'],
+      ['Чихуахуа длинношёрстный (комплекс)','3000 ₽']
+    ]},
+    {g:'Груминг кошек', items:[
+      ['Вычес без мытья','2500 ₽'],
+      ['Вычес с мытьём','3500 ₽'],
+      ['Стрижка под машинку с мытьём','3800 ₽'],
+      ['Мейн-кун: вычес с мытьём','4000 ₽']
+    ]},
+    {g:'Экспресс-линька', items:[
+      ['Бассенджи','3500 ₽'],
+      ['Мопс','3500 ₽'],
+      ['Французский бульдог','3500 ₽'],
+      ['Вельш корги пемброк','4000 ₽'],
+      ['Сиба-ину','4000 ₽']
+    ]},
+    {g:'Шпиц', items:[
+      ['Шпиц до 3 кг (гигиена)','3000 ₽'],
+      ['Шпиц мини до 3 кг (комплекс)','3500 ₽'],
+      ['Шпиц от 3 до 5 кг (комплекс)','4000 ₽'],
+      ['Шпиц от 5 кг (комплекс)','4500 ₽']
+    ]},
+    {g:'Пудель', items:[
+      ['Пудель той (гигиена)','3000 ₽'],
+      ['Пудель той (комплекс)','3500 ₽'],
+      ['Пудель карликовый (комплекс)','4000 ₽'],
+      ['Пудель королевский','7500 ₽']
+    ]},
+    {g:'Спаниель', items:[
+      ['Кавалер-кинг-чарльз спаниель','3500 ₽'],
+      ['Кокер-спаниель американский','4500 ₽'],
+      ['Кламбер-спаниель','4500 ₽']
+    ]},
+    {g:'Средние породы', items:[
+      ['Бордер колли','4000 ₽'],
+      ['Шелти','4000 ₽'],
+      ['Пшеничный терьер','4500 ₽'],
+      ['Аусси','5000 ₽'],
+      ['Керри-блю-терьер','5000 ₽']
+    ]},
+    {g:'Крупные породы', items:[
+      ['Лабрадор','5000 ₽'],
+      ['Акита-ину','5000 ₽'],
+      ['Немецкая овчарка','5500 ₽'],
+      ['Бернский зенненхунд','6000 ₽'],
+      ['Алабай','8000 ₽'],
+      ['Ньюфаундленд','10000 ₽']
+    ]},
+    {g:'Тримминг породы', items:[
+      ['Вельштерьер (стрижка)','4000 ₽'],
+      ['Вест-хайленд (стрижка)','3500 ₽'],
+      ['Гриффон (стрижка)','3500 ₽']
+    ]},
+    {g:'Мытьё и сушка собак', items:[
+      ['Мытьё и сушка до 5 кг','2000 ₽'],
+      ['Мытьё и сушка 5–12 кг','2500 ₽'],
+      ['Мытьё и сушка 12–20 кг','3000 ₽'],
+      ['Мытьё и сушка от 20 кг','3500 ₽']
+    ]},
+    {g:'Дополнительные услуги', items:[
+      ['Разбор колтунов','от 200 ₽ / 10 мин'],
+      ['Стразы','100 ₽ / шт'],
+      ['Увлажняющая маска по типу шерсти','500 ₽'],
+      ['Чистка зубов щёткой и пастой','500 ₽'],
+      ['Другое (уточню в сообщении)','']
+    ]}
+  ];
+  var svcSel = document.getElementById('f-svc');
+  SERVICES.forEach(function(cat){
+    var og = document.createElement('optgroup');
+    og.label = cat.g;
+    cat.items.forEach(function(it){
+      var o = document.createElement('option');
+      o.textContent = it[0] + (it[1] ? ' - ' + it[1] : '');
+      og.appendChild(o);
+    });
+    svcSel.appendChild(og);
+  });
+
   var day = document.getElementById('f-day');
   var opts = [];
   var now = new Date();
@@ -337,16 +455,18 @@ footer{padding:26px 0 90px;text-align:center;color:var(--muted);font-size:13px}
   }
   day.innerHTML = opts.join('');
   function upd(){
-    var svc = document.getElementById('f-svc').value;
+    var svc = svcSel.value;
+    var master = document.getElementById('f-master').value;
     var pet = document.getElementById('f-pet').value;
     var name = document.getElementById('f-name').value || '(имя)';
     var phone = document.getElementById('f-phone').value || '(телефон)';
     document.getElementById('preview').textContent =
-      'Здравствуйте! Хочу записаться: ' + svc + '. Питомец: ' + pet +
+      'Здравствуйте! Хочу записаться: ' + svc + '. Мастер: ' + master +
+      '. Питомец: ' + pet +
       '. День: ' + day.value + ', время: ' + document.getElementById('f-time').value +
       '. ' + name + ', ' + phone;
   }
-  ['f-svc','f-pet','f-day','f-time','f-name','f-phone'].forEach(function(id){
+  ['f-master','f-svc','f-pet','f-day','f-time','f-name','f-phone'].forEach(function(id){
     document.getElementById(id).addEventListener('input', upd);
     document.getElementById(id).addEventListener('change', upd);
   });
